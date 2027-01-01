@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday 🎂🤍</title>
+
+<title>Happy Birthday, Sayang! 🎂🤍</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 
@@ -49,7 +50,12 @@ body {
   width: 100%;
   max-width: 360px;
   min-height: 500px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
   position: relative;
+  box-shadow: none;
 }
 
 .page {
@@ -124,7 +130,7 @@ body {
   50% { transform:translateY(-12px) rotate(5deg); }
 }
 
-/* TEXT */
+/* TEKS */
 
 h1,h2,h3,p { margin-top:0; }
 
@@ -149,7 +155,7 @@ p {
 
 .small { font-size:13px; opacity:.75; }
 
-/* PHOTO */
+/* FOTO */
 
 .photo {
   width:100%;
@@ -184,7 +190,6 @@ p {
   transition:.2s;
   margin:4px;
   cursor:pointer;
-  touch-action:manipulation;
 }
 
 .btn:hover { transform:translateY(-2px); background:#FFDA63; }
@@ -239,7 +244,6 @@ p {
   box-shadow:0 4px 8px rgba(180,140,30,.05);
   transition:.15s;
   cursor:pointer;
-  touch-action:manipulation;
 }
 
 .key:hover { background:#FFF2BD; }
@@ -249,13 +253,6 @@ p {
   margin-top:12px;
   font-size:13px;
   color:#B99535;
-}
-
-.error {
-  min-height:18px;
-  font-size:12px;
-  color:#D66A55;
-  margin-top:5px;
 }
 
 /* OPTIONS */
@@ -282,7 +279,6 @@ p {
   margin-top:12px;
   max-height:310px;
   overflow-y:auto;
-  overscroll-behavior:contain;
 }
 
 .message-box p {
@@ -344,12 +340,10 @@ p {
   .app { padding:0; }
   .phone { width:100%; max-width:360px; min-height:500px; }
   #page1 { height:500px; min-height:500px; border-radius:28px; }
-
   #page2,#page3,#page4,#page5,#page6,#page7,#page8 {
     min-height:500px;
     padding:14px 18px;
   }
-
   .photo { height:125px; }
   h1 { font-size:23px; }
   .message-box { padding:18px 16px; }
@@ -399,31 +393,28 @@ p {
 <div class="content">
 
   <div class="password-title">
-    <h1>hallo cantikk!!<br>ada kejutan buat kamu 🎂🤍</h1>
+    <h1>hallo sayanggg!!<br>ada kejutan buat kamu 🎂🤍</h1>
     <p>coba masukin passwordnya duluu hihiii</p>
   </div>
 
-  <img src="icon6.webp" class="photo" alt="Foto kejutan">
+  <img src="icon6.webp" class="photo" alt="Foto">
 
   <div class="pass-display" id="passDisplay">♡♡♡♡♡♡</div>
 
   <div class="keypad">
-    <button type="button" class="key" onclick="pressKey('1')">1</button>
-    <button type="button" class="key" onclick="pressKey('2')">2</button>
-    <button type="button" class="key" onclick="pressKey('3')">3</button>
-    <button type="button" class="key" onclick="pressKey('4')">4</button>
-    <button type="button" class="key" onclick="pressKey('5')">5</button>
-    <button type="button" class="key" onclick="pressKey('6')">6</button>
-    <button type="button" class="key" onclick="pressKey('7')">7</button>
-    <button type="button" class="key" onclick="pressKey('8')">8</button>
-    <button type="button" class="key" onclick="pressKey('9')">9</button>
-    <button type="button" class="key" onclick="deleteKey()">⌫</button>
-    <button type="button" class="key" onclick="pressKey('0')">0</button>
-    <button type="button" class="key" onclick="resetPassword()">C</button>
+    <button class="key" onclick="pressKey('1')">1</button>
+    <button class="key" onclick="pressKey('2')">2</button>
+    <button class="key" onclick="pressKey('3')">3</button>
+    <button class="key" onclick="pressKey('4')">4</button>
+    <button class="key" onclick="pressKey('5')">5</button>
+    <button class="key" onclick="pressKey('6')">6</button>
+    <button class="key" onclick="pressKey('7')">7</button>
+    <button class="key" onclick="pressKey('8')">8</button>
+    <button class="key" onclick="pressKey('9')">9</button>
+    <button class="key" onclick="pressKey('0')" style="grid-column:2">0</button>
   </div>
 
-  <div class="error" id="errorMessage"></div>
-  <p class="hint">clue: tanggal spesial 🤍</p>
+  <p class="hint">clue: tanggal spesial kamu 🎂🤍</p>
 
 </div>
 </section>
@@ -433,15 +424,10 @@ p {
 <section class="page" id="page2">
 <div class="content">
   <img src="icon1.webp" class="character" alt="Karakter lucu">
-
-  <h1 style="color:#333;">
-    WAAAAA!!<br>berhasil dibukaaa 😭🤍
-  </h1>
-
+  <h1 style="color:#333;">WAAAAA!!<br>berhasil dibukaaa 😭🤍</h1>
   <p>ternyata kamu masih inget passwordnya hihiii.</p>
-
   <button class="btn" onclick="nextPage(3); startMusic();">
-    tap disinii cantik ♡
+    tap disinii sayang ♡
   </button>
 </div>
 </section>
@@ -451,14 +437,12 @@ p {
 <section class="page" id="page3">
 <div class="content">
   <img src="icon2.webp" class="character" alt="Karakter lucu">
-
-  <h2>cantikk, udah siap menerima kejutan ulang tahun dari aku?? 🎂</h2>
+  <h2>sayanggg, udah siap menerima kejutan ulang tahun dari aku?? 🎂</h2>
 
   <div class="options">
     <button class="btn" onclick="nextPage(4)">
       OF COURSEEEE!!
     </button>
-
     <button class="btn white" onclick="tease()">
       hmm pikir-pikir dulu
     </button>
@@ -473,15 +457,12 @@ p {
 <section class="page" id="page4">
 <div class="content">
   <img src="icon3.webp" class="character" alt="Karakter lucu">
-
   <h2>YEAYYYY!! 🎉</h2>
-
   <p>
-    akhirnyaa kamu sampai di sini!!
-    ada pesan spesial yang udah aku siapin
-    khusus buat kamu. 🤍
+    makasih udah mau buka kejutan kecil dari aku.
+    sekarang siap-siap yaa, ada pesan spesial
+    buat manusia favorit akuuu 🤍
   </p>
-
   <button class="btn" onclick="nextPage(5)">
     GASSS BUKA!! ♡
   </button>
@@ -493,15 +474,12 @@ p {
 <section class="page" id="page5">
 <div class="content">
   <img src="icon4.webp" class="character" alt="Karakter lucu">
-
   <h1>HAPPY BIRTHDAY!! 🎂</h1>
-
   <p>
-    today is all about you!!
-    semoga hari ini dipenuhi senyuman,
-    kebahagiaan, dan banyak kejutan manis.
+    today is all about youuu!!
+    semoga hari ini dipenuhi kebahagiaan,
+    senyuman, dan banyak hal menyenangkan.
   </p>
-
   <button class="btn" onclick="nextPage(6)">
     next surprise 🤍
   </button>
@@ -513,115 +491,139 @@ p {
 <section class="page" id="page6">
 <div class="content">
 
-  <h1>HAPPY BIRTHDAY CANTIKKK!!! 🎂</h1>
+  <h1>HAPPY BIRTHDAY SAYANGGG!!! 🎂</h1>
 
   <div class="message-box">
 
-    <p><b>Happy Birthday, cantikkk!! 🥳🤍</b></p>
+    <p><b>happy birthday, sayangkuuu!! 🥳🤍</b></p>
 
     <p>
-      Hai cantik, selamat ulang tahun yaaa!!
-      Akhirnya hari spesial kamu datang juga.
-      Hari ini adalah hari di mana seseorang yang
-      istimewa seperti kamu bertambah usia.
-      Semoga di umur yang baru ini ada banyak
-      kebahagiaan dan hal baik yang datang ke hidup kamu.
+      haii sayanggg, selamat ulang tahun yaaa!!
+      akhirnya hari yang spesial buat kamu datang juga.
+      hari ini aku mau nyempetin waktu buat ngucapin
+      sesuatu ke manusia yang paling spesial buat aku.
+      iyaaa, kamuuu!! 😚
     </p>
 
     <p>
-      Pertama-tama, aku mau bilang terima kasih
-      karena sudah menjadi diri kamu sendiri.
-      Terima kasih sudah berjuang sejauh ini,
-      sudah melewati banyak hal, dan tetap bertahan
-      meskipun mungkin ada hari-hari yang tidak mudah.
-      Aku harap kamu sadar kalau kamu sudah melakukan
-      banyak hal hebat sampai hari ini.
+      pertama-tama, aku mau bilang terima kasih
+      karena kamu sudah hadir di hidup aku.
+      makasih sudah jadi bagian dari hari-hari aku,
+      sudah mau dengerin cerita random aku,
+      nemenin aku, dan menghadapi segala sifat aku
+      yang kadang ngeselin ini.
+      kehadiran kamu berarti banget buat aku.
     </p>
 
     <p>
-      Di usia yang baru ini aku berharap kamu semakin
-      dewasa, semakin kuat, semakin sabar, dan semakin
-      bahagia. Semoga semua hal yang selama ini kamu
-      usahakan bisa mendapatkan hasil yang indah.
-      Jangan pernah berhenti percaya sama diri kamu sendiri.
+      di hari ulang tahun kamu ini, aku berharap
+      semoga semua hal baik selalu datang menghampiri
+      kamu. semoga kamu selalu diberikan kesehatan,
+      umur yang berkah, kebahagiaan, dan rezeki
+      yang lancar. semoga semua urusan kamu
+      dipermudah dan semua doa baik kamu
+      satu per satu bisa terwujud. 🤍
     </p>
 
     <p>
-      Semoga kesehatan kamu selalu terjaga,
-      rezekinya semakin lancar, pekerjaannya dimudahkan,
-      dan setiap langkah kamu selalu diberikan jalan
-      yang baik. Semoga kamu juga selalu dikelilingi
-      orang-orang tulus yang menyayangi dan menghargai kamu.
+      aku juga berharap semoga semua hal yang
+      sedang kamu perjuangkan sekarang bisa
+      mendapatkan hasil yang terbaik.
+      jangan gampang menyerah ya, sayang.
+      kalau ada sesuatu yang belum berhasil,
+      jangan langsung merasa gagal.
+      masih banyak kesempatan baik yang
+      menunggu kamu di depan sana.
     </p>
 
     <p>
-      Aku tahu mungkin tidak semua hari berjalan sesuai
-      keinginan kamu. Ada kalanya capek, bad mood,
-      banyak pikiran, atau merasa ingin menyerah.
-      Tapi aku berharap kamu tidak terlalu keras
-      sama diri sendiri yaa. Kamu juga berhak istirahat,
-      menikmati hidup, dan merasakan bahagia.
+      semoga kamu selalu punya alasan untuk
+      tersenyum setiap harinya. jangan terlalu
+      keras sama diri sendiri yaa.
+      kalau capek, istirahat dulu.
+      kalau lagi banyak pikiran, jangan
+      dipendam sendirian. kamu juga berhak
+      merasa tenang dan bahagia.
     </p>
 
     <p>
-      Kalau suatu saat kamu merasa lelah,
-      jangan ragu untuk cerita. Kalau mau mengeluh,
-      cerita aja. Kalau mau ketawa, aku juga siap
-      nemenin. Semoga kehadiran aku bisa menjadi
-      salah satu hal kecil yang membuat hari-hari
-      kamu terasa lebih menyenangkan.
+      aku mungkin nggak selalu bisa memberikan
+      sesuatu yang besar buat kamu, tapi aku
+      berharap hal kecil yang aku buat ini
+      bisa bikin kamu tersenyum.
+      semoga kamu suka sama kejutan sederhana
+      dari aku ini hihiii. 🥹
     </p>
 
     <p>
-      Semoga di umur yang baru ini satu per satu
-      keinginan kamu bisa tercapai. Semoga impian
-      yang selama ini kamu simpan tidak hanya menjadi
-      angan-angan, tetapi benar-benar bisa menjadi
-      kenyataan. Aku akan selalu mendoakan hal-hal
-      baik untuk kamu.
+      terima kasih sudah menjadi diri kamu sendiri.
+      terima kasih untuk semua cerita, tawa,
+      perhatian, dan hal-hal sederhana yang
+      sudah kamu berikan selama ini.
+      mungkin kelihatannya biasa saja,
+      tapi buat aku semuanya punya arti.
     </p>
 
     <p>
-      Jangan lupa untuk selalu bersyukur atas
-      setiap proses yang sudah kamu lewati.
-      Tidak perlu membandingkan perjalanan kamu
-      dengan orang lain, karena setiap orang punya
-      waktunya masing-masing. Nikmati setiap prosesnya
-      dan tetap semangat ya cantik!!
+      semoga di usia kamu yang sekarang,
+      kamu bisa menjadi pribadi yang semakin
+      dewasa, semakin kuat, semakin bijak,
+      dan semakin dekat dengan semua impian
+      yang ingin kamu capai.
+      semoga langkah kamu selalu dikelilingi
+      orang-orang baik dan hal-hal baik.
     </p>
 
     <p>
-      Sekali lagi, selamat bertambah usia.
-      Semoga tahun ini menjadi salah satu tahun
-      terbaik dalam hidup kamu. Lebih banyak senyum,
-      lebih banyak tawa, lebih banyak cerita indah,
-      dan tentunya lebih banyak alasan untuk bahagia.
+      kalau suatu hari nanti kamu merasa
+      dunia sedang nggak berpihak sama kamu,
+      ingat yaa kalau kamu sudah melewati
+      banyak hal sampai bisa berada di titik ini.
+      aku harap kamu selalu bangga sama diri
+      sendiri, karena kamu sudah berusaha
+      sejauh ini.
     </p>
 
     <p>
-      Pokoknya hari ini kamu harus bahagia yaaa!!
-      Jangan lupa makan enak, istirahat yang cukup,
-      dan nikmati hari spesial kamu.
-      Kamu pantas mendapatkan semua hal baik di dunia ini.
+      pokoknya, jangan lupa bahagia ya sayang!!
+      perbanyak senyumnya, kurangi sedihnya,
+      jangan lupa jaga kesehatan, jangan
+      terlalu sering begadang, dan jangan
+      lupa makan tepat waktu.
+      aku mau kamu selalu dalam keadaan baik.
     </p>
 
     <p>
-      Maaf kalau ucapan ini masih sederhana,
-      tapi semua doa baik ini benar-benar aku harapkan
-      untuk kamu. Semoga kamu suka dengan kejutan kecil
-      yang sudah aku siapkan ini. 🤍
+      sekali lagi, selamat ulang tahun
+      manusia favorit akuuu!!
+      semoga tahun ini menjadi salah satu
+      tahun terbaik dalam hidup kamu.
+      semoga lebih banyak kebahagiaan,
+      lebih banyak pencapaian, dan lebih
+      banyak cerita indah yang bisa kamu
+      kenang nantinya. 🎂✨
     </p>
 
     <p>
-      HAPPY BIRTHDAY SEKALI LAGI, CANTIKKK!!
-      Tetap jadi pribadi yang ceria, baik,
-      dan jangan pernah kehilangan senyum indah kamu.
-      Semangat terus untuk semua hal yang sedang kamu perjuangkan!! 🥳🎂
+      enjoy your special day, sayanggg!!
+      semoga semua hal baik selalu menyertai kamu.
+      tetap jadi diri kamu yang aku kenal,
+      tetap semangat mengejar impian,
+      dan jangan pernah berhenti percaya
+      sama kemampuan diri sendiri.
+    </p>
+
+    <p>
+      happy birthday sekali lagi, sayangkuuu!!
+      semoga panjang umur, sehat selalu,
+      dilancarkan rezekinya, dan selalu
+      diberikan kebahagiaan.
+      have the happiest birthday ever!! 🥳🤍
     </p>
 
     <p style="text-align:center; margin-top:25px;">
-      with lots of warm wishes,<br>
-      🤍✨
+      with lots of love,<br>
+      someone who cares about you 🤍
     </p>
 
   </div>
@@ -639,21 +641,21 @@ p {
 <div class="content">
   <img src="icon5.webp" class="character" alt="Karakter lucu">
 
-  <h1>MAKE A WISH!! 🎂</h1>
+  <h1>CHEERS TO<br>YOUR NEW AGE!! 🎉</h1>
 
   <p>
-    tutup mata sebentar, pikirkan semua
-    harapan yang ingin kamu wujudkan,
-    lalu tiup lilinnya!! 🕯️
+    satu tahun bertambah, satu bab baru dimulai.
+    semoga perjalanan kamu ke depannya
+    dipenuhi banyak hal baik.
   </p>
 
   <p>
-    semoga semua doa baik kamu
-    menemukan jalannya untuk terkabul.
+    more happiness, more achievements,
+    more laughter, and more beautiful memories!!
   </p>
 
   <button class="btn" onclick="nextPage(8)">
-    last surprise ♡
+    last one ♡
   </button>
 </div>
 </section>
@@ -664,16 +666,17 @@ p {
 <div class="content">
   <img src="icon7.webp" class="character" alt="Karakter lucu">
 
-  <h1>HAPPY BIRTHDAY!!</h1>
+  <h1>HAPPY BIRTHDAY<br>ONCE AGAIN!! 🎂</h1>
 
   <p>
-    another year older, another year stronger.
-    semoga hari-hari kamu selalu dipenuhi
-    kebahagiaan dan cerita indah.
+    semoga hari ini jadi awal dari banyak
+    kebahagiaan baru dalam hidup kamu.
+    tetap sehat, tetap semangat,
+    dan selalu bahagia yaa, sayang!! 🤍
   </p>
 
   <p style="font-size:18px;">
-    stay happy, cantikk!! 🎂🤍
+    stay happy, sayang!! 🎂🤍
   </p>
 
   <button class="btn" onclick="location.reload()">
@@ -696,7 +699,6 @@ onclick="toggleMusic()"
 aria-label="Putar atau hentikan musik">♪</button>
 
 <script>
-
 let currentPage = 1;
 let password = "";
 let checkingPassword = false;
@@ -711,7 +713,6 @@ music.volume = 0.7;
 /* PINDAH HALAMAN */
 
 function nextPage(page) {
-
   document.querySelectorAll(".page").forEach(p => {
     p.classList.remove("active");
   });
@@ -736,100 +737,37 @@ function nextPage(page) {
 
 /* PASSWORD */
 
-function updatePasswordDisplay() {
+function pressKey(num) {
+  if (checkingPassword || password.length >= 6) return;
+
+  password += num;
 
   document.getElementById("passDisplay").textContent =
     "●".repeat(password.length) +
     "♡".repeat(6 - password.length);
 
-}
-
-function pressKey(num) {
-
-  if (checkingPassword || password.length >= 6) return;
-
-  password += num;
-
-  updatePasswordDisplay();
-
-  document.getElementById("errorMessage").textContent = "";
-
   if (password.length === 6) {
-
     checkingPassword = true;
 
     setTimeout(() => {
-
       if (password === correctPassword) {
-
         nextPage(2);
         startMusic();
         createHearts(18);
-
       } else {
-
-        document.getElementById("errorMessage").textContent =
-          "Password salah, coba lagi yaa cantik! 🤍";
-
+        alert("passwordnya salah sayanggg 😭 coba lagi yaa!");
         password = "";
-        updatePasswordDisplay();
-
+        document.getElementById("passDisplay").textContent = "♡♡♡♡♡♡";
       }
 
       checkingPassword = false;
-
     },300);
-
   }
-
 }
-
-function deleteKey() {
-
-  if (checkingPassword) return;
-
-  password = password.slice(0,-1);
-
-  updatePasswordDisplay();
-
-}
-
-function resetPassword() {
-
-  if (checkingPassword) return;
-
-  password = "";
-
-  updatePasswordDisplay();
-
-  document.getElementById("errorMessage").textContent = "";
-
-}
-
-/* KEYBOARD LAPTOP */
-
-document.addEventListener("keydown", function(event) {
-
-  if (currentPage !== 1) return;
-
-  if (/^[0-9]$/.test(event.key)) {
-    pressKey(event.key);
-  }
-
-  if (event.key === "Backspace") {
-    deleteKey();
-  }
-
-  if (event.key === "Escape") {
-    resetPassword();
-  }
-
-});
 
 /* MUSIK */
 
 function startMusic() {
-
   music.play()
     .then(() => {
       musicBtn.classList.add("playing");
@@ -838,24 +776,23 @@ function startMusic() {
     .catch(() => {
       musicBtn.classList.remove("playing");
     });
-
 }
 
 function toggleMusic() {
-
   if (music.paused) {
     startMusic();
   } else {
     music.pause();
     musicBtn.classList.remove("playing");
   }
-
 }
 
+window.addEventListener("load", () => {
+  startMusic();
+});
+
 function unlockMusic() {
-
   if (music.paused) startMusic();
-
 }
 
 document.addEventListener("pointerdown",unlockMusic,{once:true});
@@ -863,26 +800,20 @@ document.addEventListener("pointerdown",unlockMusic,{once:true});
 /* TOMBOL ISENG */
 
 function tease() {
-
   document.getElementById("teaseText").textContent =
-    "LAHHH kok mikir-mikir 😭 ayoo dong cantik, hari ini kan hari spesial kamu!!";
-
+    "LAHHH kok mikir-mikir 😭 ayoo dong sayang, masa nggak excited sama aku?!";
 }
 
 /* LOVE BERTERBANGAN */
 
 function createHearts(amount = 12) {
-
-  const hearts = ["💛","💛","♡","♥︎","✦","🎂","✨","🎉"];
+  const hearts = ["💛","💛","♡","♥︎","✦","🎂","✨"];
 
   for (let i = 0; i < amount; i++) {
-
     setTimeout(() => {
-
       const heart = document.createElement("div");
 
       heart.className = "heart";
-
       heart.textContent =
         hearts[Math.floor(Math.random()*hearts.length)];
 
@@ -897,24 +828,16 @@ function createHearts(amount = 12) {
       },8000);
 
     },i*180);
-
   }
-
 }
 
 /* LOVE MUNCUL BERKALA */
 
 setInterval(() => {
-
   if (currentPage > 1) {
     createHearts(4);
   }
-
 },9000);
-
-/* INISIALISASI */
-
-updatePasswordDisplay();
 
 </script>
 
